@@ -1,6 +1,6 @@
 # Java environment prerequisites
 - Install :
-    - JDK 10.0.1 [download link](http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html)
+    - JDK 10.0.1 [download link](http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html){:target="_blank"}
     - Maven 3.5.0 [download link](https://archive.apache.org/dist/maven/maven-3/3.5.0/binaries/)
     - Comfortable editor (_Visual Studio Code_ / _Notepad++_ / EmEditor / ...)
     - IntelliJ Ultimate Edition 2018.2 [download link](https://www.jetbrains.com/idea/download)
