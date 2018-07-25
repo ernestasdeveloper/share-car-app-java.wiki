@@ -11,11 +11,13 @@
   * Request: `{route, dateTime, driver}`
 * `GET /api/rides?status={status}&passenger={passenger_id}&trip={trip_id}`
   * Get list of Rides
+  * Tied to LazyRideView
   * All arguments optional
-  * Response: `{id, passenger_id, status, trip_id}`
+  * Response: `{id, passenger_id, status, trip_id, driver_firstname, driver_lastname}`
 * `GET /api/rides/{id}`
   * Get single Ride
-  * Response: `{id, passenger, trip}`
+  * Tied to RideView
+  * Response: `{id, status, passenger_id, passenger_firstname, passenger_lastname, trip_id, driver_firstname, driver_lastname}`
 * `POST /api/rides`
   * Create a new Ride request
   * Request: `{passenger, trip}`
