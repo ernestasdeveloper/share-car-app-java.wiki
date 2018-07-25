@@ -13,7 +13,7 @@
   * Get list of Rides
   * All arguments optional
   * Request: `{status?, passenger?, trip?}`
-* `GET /api/rides/{id}
+* `GET /api/rides/{id}`
   * Get single Ride
   * Response: `{id, passenger, trip}`
 * `POST /api/rides`
