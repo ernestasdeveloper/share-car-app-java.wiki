@@ -13,7 +13,7 @@
   * Get list of Rides
   * Tied to LazyRideView
   * All arguments optional
-  * Response: `{id, passenger_id, status, trip_id, driver_firstname, driver_lastname}`
+  * Response: `{id, status, passenger_id, trip_id, driver_firstname, driver_lastname}`
 * `GET /api/rides/{id}`
   * Get single Ride
   * Tied to RideView
