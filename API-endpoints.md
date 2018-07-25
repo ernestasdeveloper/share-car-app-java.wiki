@@ -15,4 +15,14 @@
 - Request: `{status?, passenger?, trip?}`
 * `GET /api/rides/{id}
 - Get single Ride
-- Response: `{id, passenger, trip}'
+- Response: `{id, passenger, trip}`
+* `POST /api/rides`
+- Create a new Ride request
+- Request: `{passenger, trip}`
+- Ride status set to `REQUEST_PENDING`
+* `PUT /api/rides/{id}`
+- Update status of Ride
+- Request: `{status}`
+* `PUT /api/trips/{id}`
+- Update status of Trip
+- Request: `{status}`
