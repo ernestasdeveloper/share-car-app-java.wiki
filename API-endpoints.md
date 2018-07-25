@@ -1,6 +1,6 @@
-* `GET /api/trips?status={status}`:
+* `GET /api/trips?status={status}?driver={driver_id}`:
   * Get list of all Trips
-  * Filter by status (if provided)
+  * Filter by status and/or driver(if provided)
   * Status: `SCHEDULED`, `CANCELLED` or `SUCCESSFUL`
   * Response: `{id, route, status, dateTime, driver}`
 * `GET /api/trips/{id}`
