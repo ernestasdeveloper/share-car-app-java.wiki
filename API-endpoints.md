@@ -1,18 +1,18 @@
-* `GET /api/trips?status={status}?driver={driver_id}`:
+* `GET /api/trips?status={status}&driver={driver_id}`:
   * Get list of all Trips
   * Filter by status and/or driver(if provided)
   * Status: `SCHEDULED`, `CANCELLED` or `SUCCESSFUL`
-  * Response: `{id, route, status, dateTime, driver}`
+  * Response: `{id, route, status, dateTime, driver_firstname, driver_lastname}`
 * `GET /api/trips/{id}`
   * Get single Trip
-  * Response: `{id, route, status, dateTime, driver}`
+  * Response: `{id, route, status, dateTime, driver_id, driver_firstname, driver_lastname}`
 * `POST /api/trips`
   * Create new Trip
   * Request: `{route, dateTime, driver}`
-* `GET /api/rides?status={status}?passenger={passenger_id}?trip={trip_id}`
+* `GET /api/rides?status={status}&passenger={passenger_id}&trip={trip_id}`
   * Get list of Rides
   * All arguments optional
-  * Request: `{status?, passenger_id?, trip_id?}`
+  * Response: `{id, 
 * `GET /api/rides/{id}`
   * Get single Ride
   * Response: `{id, passenger, trip}`
