@@ -12,7 +12,7 @@
 * `GET /api/rides?status={status}&passenger={passenger_id}&trip={trip_id}`
   * Get list of Rides
   * All arguments optional
-  * Response: `{id, 
+  * Response: `{id, passenger_id, status, trip_id}`
 * `GET /api/rides/{id}`
   * Get single Ride
   * Response: `{id, passenger, trip}`
