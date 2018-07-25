@@ -13,15 +13,6 @@
 - Get list of Rides
 - All arguments optional
 - Request: `{status?, passenger?, trip?}`
-* `GET 
-
-private Long id;
-
-    private String route;
-    private TripStatus status;
-    private LocalDateTime dateTime;
-    @ManyToOne
-    @JoinColumn(name="driver_id")
-    private User driver;
-    @OneToMany(mappedBy = "trip")
-    private List<Ride> rides = new ArrayList<>();
+* `GET /api/rides/{id}
+- Get single Ride
+- Response: `{id, passenger, trip}'
