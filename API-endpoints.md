@@ -9,10 +9,10 @@
 * `POST /api/trips`
   * Create new Trip
   * Request: `{route, dateTime, driver}`
-* `GET /api/rides?status={status}?passenger={passenger}?trip={trip}`
+* `GET /api/rides?status={status}?passenger={passenger_id}?trip={trip_id}`
   * Get list of Rides
   * All arguments optional
-  * Request: `{status?, passenger?, trip?}`
+  * Request: `{status?, passenger_id?, trip_id?}`
 * `GET /api/rides/{id}`
   * Get single Ride
   * Response: `{id, passenger, trip}`
