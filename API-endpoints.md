@@ -28,3 +28,6 @@
 * `PUT /api/trips/{id}`
   * Update status of Trip
   * Request: `{status}`
+* `POST /api/users`
+  * Create a new User
+  * Request: `{firstName, lastName, email, phoneNo}`
