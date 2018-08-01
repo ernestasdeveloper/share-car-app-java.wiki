@@ -31,3 +31,6 @@
 * `POST /api/users`
   * Create a new User
   * Request: `{firstName, lastName, email, phoneNo}`
+* `GET /api/users/{id}`
+  * Get User information
+  * Response: `{id, firstName, lastName, email, phoneNo}`
